@@ -1,0 +1,42 @@
+.card{
+  width: 250px;
+  height: 600px;
+  display: flex;
+  justify-content: space-between;
+   border: 3px solid black;
+   border-radius: 20px; 
+   padding: 10px;
+   background-color: white;
+   color: red; 
+}
+
+#playing-cards{
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  
+}
+
+.left{
+  align-self: flex-start;
+  font-size: 64px;
+}
+
+.middle{
+  display: flex;
+  flex-direction: column;
+  align-self: center;
+  font-size: 96px;
+}
+
+.right{
+  align-self: flex-end;
+  transform: rotate(180deg);
+  font-size: 64px;
+}
+
+body{
+  background-color: gray;
+}
+
